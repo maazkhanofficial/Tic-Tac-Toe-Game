@@ -8,12 +8,13 @@
   </head>
   <body>
     <main class="h-full w-full bg-[#05614b] flex">
-      <div class="container h-screen w-screen flex justify-center items-center ">
+      <div class="container h-screen w-screen flex flex-col justify-center items-center ">
+        
         <div
           class="game-container rounded-2xl grid grid-cols-3 grid-rows-3 h-[50%] w-[28%] text-white gap-5"
         >
-          <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl ">x</div>
-          <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl ">o</div>
+          <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
+          <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
           <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
           <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
           <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
@@ -22,10 +23,13 @@
           <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
           <div class="box bg-[#020e0e]  rounded-sm text-center text-4xl "></div>
         </div>
-        <div class="text-white ml-9">
-            Here we are doing work
+        <div id="reset-btn" class=" mt-8 p-4 rounded-2xl text-white bg-[#020e0e]">
+          <button>Reset button</button>
         </div>
       </div>
     </main>
+
+
+    <script src="script.js"></script>
   </body>
 </html>
